@@ -1,0 +1,83 @@
+
+/* General page styling */
+body {
+  background-color: #141414;
+  color: #ffffff;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Profile card */
+.profile-card {
+  background-color: #1f1f1f;
+  width: 320px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+
+/* Profile picture */
+.profile-image {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+/* Name */
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* Location */
+.location {
+  color: #c5f82a;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Description */
+.description {
+  font-size: 14px;
+  margin: 25px 0;
+}
+
+
+/* Social links */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.social-links a {
+  background-color: #333333;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.social-links a:hover {
+  background-color: #c5f82a;
+  color: #141414;
+}
+
+
+/* Footer */
+.attribution {
+  position: absolute;
+  bottom: 10px;
+  font-size: 11px;
+  text-align: center;
+}
